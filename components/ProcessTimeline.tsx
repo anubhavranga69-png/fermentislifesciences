@@ -128,12 +128,24 @@ export function ProcessTimeline() {
   return (
     <section
       id="process"
-      className="relative py-12 sm:py-14 lg:py-16 bg-gradient-to-b from-white via-[#fafafa] to-white overflow-hidden scroll-mt-16 sm:scroll-mt-20"
+      className="relative py-12 sm:py-14 lg:py-16 bg-gradient-to-b from-[#fdf9f4] via-[#faf6f0] to-[#fdfaf5] overflow-hidden scroll-mt-16 sm:scroll-mt-20"
     >
-      {/* Subtle decorative background glow */}
+      {/* Light warm ambient glow orbs matching the orange/green timeline accents */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-10 left-1/2 -translate-x-1/2 w-[780px] h-[340px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(245,134,52,0.06),transparent_68%)]"
+        className="pointer-events-none absolute top-10 left-1/2 -translate-x-1/2 w-[820px] h-[360px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(245,134,52,0.12),transparent_68%)]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-[28%] -left-24 w-[460px] h-[460px] rounded-full bg-[radial-gradient(circle_at_center,rgba(245,134,52,0.11),transparent_68%)]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-[52%] -right-24 w-[500px] h-[500px] rounded-full bg-[radial-gradient(circle_at_center,rgba(41,178,70,0.08),transparent_68%)]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-16 left-[18%] w-[480px] h-[360px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(245,176,102,0.12),transparent_70%)]"
       />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
