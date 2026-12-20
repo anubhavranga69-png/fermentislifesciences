@@ -2,9 +2,9 @@ import { footerLinks, siteConfig } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="bg-[#2f3241] text-white pt-12 sm:pt-16 pb-20 sm:pb-8">
+    <footer className="bg-[#2f3241] text-white pt-10 sm:pt-11 pb-16 sm:pb-5">
       <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 pb-10 sm:pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 pb-7 sm:pb-8 border-b border-white/10">
           {/* Brand Column */}
           <div>
             <div className="bg-white inline-block px-3 py-2 rounded mb-5">
@@ -59,10 +59,10 @@ export function Footer() {
 
           {/* Company Links */}
           <div>
-            <h3 className="text-base font-bold mb-5 text-white relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-10 after:h-0.5 after:bg-[#f58634]">
+            <h3 className="text-base font-bold mb-3.5 text-white relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-10 after:h-0.5 after:bg-[#f58634]">
               Company
             </h3>
-            <ul className="space-y-2 text-sm text-white/75">
+            <ul className="space-y-1.5 text-sm text-white/75">
               {footerLinks.company.map((link) => (
                 <li key={link.label}>
                   <a
@@ -78,10 +78,10 @@ export function Footer() {
 
           {/* Manufacturing Links */}
           <div>
-            <h3 className="text-base font-bold mb-5 text-white relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-10 after:h-0.5 after:bg-[#f58634]">
+            <h3 className="text-base font-bold mb-3.5 text-white relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-10 after:h-0.5 after:bg-[#f58634]">
               Custom Manufacturing
             </h3>
-            <ul className="space-y-2 text-sm text-white/75">
+            <ul className="space-y-1.5 text-sm text-white/75">
               {footerLinks.manufacturing.map((link) => (
                 <li key={link.label}>
                   <a
@@ -97,13 +97,13 @@ export function Footer() {
 
           {/* Addresses Column */}
           <div>
-            <h3 className="text-base font-bold mb-5 text-white relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-10 after:h-0.5 after:bg-[#f58634]">
+            <h3 className="text-base font-bold mb-3.5 text-white relative pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-10 after:h-0.5 after:bg-[#f58634]">
               Address
             </h3>
-            <div className="space-y-4 text-sm text-white/75">
+            <div className="space-y-2.5 text-sm text-white/75">
               {siteConfig.units.map((unit) => (
                 <div key={unit.label}>
-                  <p className="font-bold text-[#f58634] text-xs uppercase tracking-wider mb-1">
+                  <p className="font-bold text-[#f58634] text-xs uppercase tracking-wider mb-0.5">
                     {unit.label}
                   </p>
                   <a
@@ -114,7 +114,7 @@ export function Footer() {
                   >
                     {unit.fullAddress}
                   </a>
-                  <p className="mt-1 text-xs">
+                  <p className="mt-0.5 text-xs">
                     <a
                       href={`tel:${siteConfig.phone}`}
                       className="hover:text-[#f58634]"
@@ -135,7 +135,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-6 text-center text-xs text-white/60">
+        <div className="pt-4 text-center text-xs text-white/60">
           {siteConfig.copyright}
         </div>
       </div>

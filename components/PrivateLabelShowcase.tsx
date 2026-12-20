@@ -205,7 +205,7 @@ export function PrivateLabelShowcase() {
   return (
     <section
       id="private-label"
-      className="relative bg-white border-t border-gray-200/70 py-14 sm:py-20 lg:py-28 overflow-x-clip scroll-mt-16 sm:scroll-mt-20"
+      className="relative bg-[#f7f5f2] border-t border-[#ebe7e1] py-14 sm:py-20 lg:py-28 overflow-x-clip scroll-mt-16 sm:scroll-mt-20"
     >
       <div className="max-w-7xl w-full mx-auto px-5 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -270,18 +270,9 @@ export function PrivateLabelShowcase() {
                   <h3 className="text-lg sm:text-xl font-extrabold leading-snug tracking-tight mb-2">
                     {cat.title}
                   </h3>
-                  <p className="text-[13px] text-white/85 leading-relaxed mb-4">
+                  <p className="text-[13px] text-white/85 leading-relaxed">
                     {cat.summary}
                   </p>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[#f58634] group-hover:text-white transition-colors">
-                    <span>Explore Category</span>
-                    <span
-                      aria-hidden="true"
-                      className="transition-transform duration-300 group-hover:translate-x-1"
-                    >
-                      →
-                    </span>
-                  </span>
                 </div>
               </a>
             </div>

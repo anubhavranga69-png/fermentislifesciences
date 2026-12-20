@@ -291,12 +291,12 @@ export default function HomePage() {
         <PrivateLabelShowcase />
 
         {/* Bottom CTA Strip */}
-        <section className="bg-[#f58634] text-white py-12 sm:py-14">
+        <section className="bg-[#f58634] text-white py-8 sm:py-9">
           <div className="max-w-5xl mx-auto px-5 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-2xl sm:text-3xl font-extrabold mb-3">
+            <h2 className="text-2xl sm:text-3xl font-extrabold mb-2">
               Request A Price Quote
             </h2>
-            <p className="text-sm sm:text-base text-white/95 mb-6 max-w-2xl mx-auto">
+            <p className="text-sm sm:text-[15px] text-white/95 mb-4 max-w-2xl mx-auto">
               Fill out our &ldquo;get a quote&rdquo; form and we&apos;ll send you
               a custom price quote so you can start making your nutraceutical
               supplements.
@@ -304,13 +304,13 @@ export default function HomePage() {
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 max-w-xs sm:max-w-none mx-auto">
               <a
                 href="#quote"
-                className="inline-flex items-center justify-center min-h-[48px] sm:min-h-0 px-7 py-3 bg-[#2f3241] hover:bg-[#1f222d] text-white font-bold text-sm uppercase tracking-wider rounded-md transition-colors"
+                className="inline-flex items-center justify-center min-h-[46px] sm:min-h-0 px-7 py-2.5 bg-[#2f3241] hover:bg-[#1f222d] text-white font-bold text-sm uppercase tracking-wider rounded-md transition-colors"
               >
                 Request a Custom Quote
               </a>
               <a
                 href={`tel:${siteConfig.phone}`}
-                className="inline-flex items-center justify-center min-h-[48px] sm:min-h-0 px-7 py-3 bg-white text-[#2f3241] hover:bg-gray-100 font-bold text-sm rounded-md transition-colors"
+                className="inline-flex items-center justify-center min-h-[46px] sm:min-h-0 px-7 py-2.5 bg-white text-[#2f3241] hover:bg-gray-100 font-bold text-sm rounded-md transition-colors"
               >
                 Call: {siteConfig.phoneDisplay}
               </a>

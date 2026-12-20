@@ -1,7 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { manufacturingSection, type DosageForm } from "@/data/site";
+
+const emptySubscribe = () => () => {};
+const getClientSnapshot = () => true;
+const getServerSnapshot = () => false;
 
 function ManufacturingRow({
   item,
@@ -13,6 +17,11 @@ function ManufacturingRow({
   const rowRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [visible, setVisible] = useState(false);
+  const isClient = useSyncExternalStore(
+    emptySubscribe,
+    getClientSnapshot,
+    getServerSnapshot
+  );
 
   const isReversed = index % 2 === 1;
   const isTinted = index % 2 === 1;
@@ -81,18 +90,23 @@ function ManufacturingRow({
               isReversed ? "lg:order-2" : "lg:order-1"
             }`}
           >
-            <div className="rounded-lg overflow-hidden bg-[#2f3241] border border-gray-200/80 shadow-[0_14px_38px_-16px_rgba(47,50,65,0.28)] aspect-video">
-              <video
-                ref={videoRef}
-                src={item.video}
-                poster={item.image}
-                muted
-                loop
-                playsInline
-                controls
-                preload="metadata"
-                className="w-full h-full object-cover"
-              />
+            <div
+              className="rounded-lg overflow-hidden bg-[#2f3241] bg-cover bg-center border border-gray-200/80 shadow-[0_14px_38px_-16px_rgba(47,50,65,0.28)] aspect-video"
+              style={{ backgroundImage: `url('${item.image}')` }}
+            >
+              {isClient && (
+                <video
+                  ref={videoRef}
+                  src={item.video}
+                  poster={item.image}
+                  muted
+                  loop
+                  playsInline
+                  controls
+                  preload="metadata"
+                  className="w-full h-full object-cover"
+                />
+              )}
             </div>
           </div>
 
