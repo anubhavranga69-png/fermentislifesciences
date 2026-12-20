@@ -69,7 +69,13 @@ export function WelcomeGate() {
           <span className="text-[#f58634]">ANUBHAV</span>
         </h1>
 
-        <div className="w-12 h-[3px] bg-[#f58634] mx-auto mb-6 rounded-full" />
+        <div className="w-12 h-[3px] bg-[#f58634] mx-auto mb-5 rounded-full" />
+
+        <p className="text-sm text-white/75 leading-relaxed mb-6 max-w-sm mx-auto">
+          Note: This is only a homepage redesign created to showcase my skills.
+          For the best viewing experience, please open it on a laptop or PC
+          screen.
+        </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8 text-sm">
           <a
