@@ -3,11 +3,11 @@ import { CustomManufacturing } from "@/components/CustomManufacturing";
 import { Header } from "@/components/Header";
 import { HeroVideo } from "@/components/HeroVideo";
 import { Footer } from "@/components/Footer";
-import { IntroSplash } from "@/components/IntroSplash";
 import { PrivateLabelShowcase } from "@/components/PrivateLabelShowcase";
 import { ProcessTimeline } from "@/components/ProcessTimeline";
 import { QuoteForm } from "@/components/QuoteForm";
 import { StatsStrip } from "@/components/StatsStrip";
+import { WelcomeGate } from "@/components/WelcomeGate";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import {
   aboutContent,
@@ -19,7 +19,7 @@ import {
 export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-white overflow-x-clip">
-      <IntroSplash />
+      <WelcomeGate />
       <Header />
 
       <main className="flex-1">
